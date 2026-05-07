@@ -1,0 +1,341 @@
+{
+  "presetFields": [
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "✅ 승인됨",
+          "2": "❌ 거절됨",
+          "3": "🛑 중단됨"
+        }
+      },
+      "name": "adr_status",
+      "id": "7t1cV9",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🟢 완전해결",
+          "2": "🟡 부분해결",
+          "3": "🔴 미해결"
+        }
+      },
+      "name": "error_status",
+      "id": "EWc0lI",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "⭐️",
+          "2": "⭐️⭐️",
+          "3": "⭐️⭐️⭐️",
+          "4": "⭐️⭐️⭐️⭐️",
+          "5": "⭐️⭐️⭐️⭐️⭐️"
+        }
+      },
+      "name": "rate",
+      "id": "FF6yTO",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🥹 감동",
+          "2": "😆 행복",
+          "3": "🏃🏻 열정적인",
+          "4": "💪🏻 성취감",
+          "5": "😊 기쁨",
+          "6": "😮‍💨 안도",
+          "7": "🥰 설렘",
+          "8": "🤐 무기력",
+          "9": "😞 낙심",
+          "10": "😨 불안",
+          "11": "🤒 두통",
+          "12": "😫 짜증",
+          "13": "😡 분노",
+          "14": "😴 피곤함",
+          "15": "😱 공포",
+          "16": "🫠 지침",
+          "17": "😪 게으름",
+          "18": "😞 실망감",
+          "19": "😵‍💫 어수선함",
+          "20": "😵‍💫 혼란"
+        }
+      },
+      "name": "mood",
+      "id": "QTco8N",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "📄 초안",
+          "2": "🧐 검토중",
+          "3": "✅ 확정",
+          "4": "🗑️ 폐기"
+        }
+      },
+      "name": "project_status",
+      "id": "T8OGvh",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🔥 매우중요",
+          "2": "⭐️ 중요",
+          "3": "🟢 보통",
+          "4": "🧩 아직 덜중요",
+          "5": "🛑 낮은 중요도"
+        }
+      },
+      "name": "priority",
+      "id": "XOHoBS",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "0% - 시작전 ",
+          "2": "25% - 공부시작",
+          "3": "50% - 핵심개념 파악",
+          "4": "75% - 실습 완료",
+          "5": "100% - 완벽숙지"
+        }
+      },
+      "name": "progress",
+      "id": "e08ZQN",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🚨 API 오류",
+          "2": "💾 설치 오류",
+          "3": "🎯 사용법 오류",
+          "4": "🔧 환경 오류",
+          "5": "🐛 버그",
+          "6": "📁 기타"
+        }
+      },
+      "name": "error_category",
+      "id": "ikq6aI",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🧑🏻‍💻 정지혁",
+          "2": "🤝 같이"
+        }
+      },
+      "name": "incharge",
+      "id": "xANmx8",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "GET",
+          "2": "POST",
+          "3": "PATCH",
+          "4": "PUT",
+          "5": "DELETE"
+        }
+      },
+      "name": "http_method",
+      "id": "Cd3Oi5",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "📥 검토 전",
+          "2": "🔍 검토 중",
+          "3": "✅ 채택",
+          "4": "⏸️  보류",
+          "5": "🗑️  폐기"
+        }
+      },
+      "name": "idea_status",
+      "id": "MQdszo",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "💡 새 기능",
+          "2": "🔧 기존 개선",
+          "3": "🎨 UX 개선",
+          "4": "⚡ 성능 개선",
+          "5": "🛠️  기술 부채"
+        }
+      },
+      "name": "idea_type",
+      "id": "epXWye",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🚨 P0 (필수 기능)",
+          "2": "⭐️ P1 (핵심 기능)",
+          "3": "🧩 P2 (중요하지만 급하지 않음)",
+          "4": "🛠️ P3 (개선사항)"
+        }
+      },
+      "name": "requirement_priority",
+      "id": "I8LNZU",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🔖 v1.0",
+          "2": "🔖 v2.0",
+          "3": "🔖 v3.0",
+          "4": "🔖 v4.0",
+          "5": "🔖 v5.0"
+        }
+      },
+      "name": "version",
+      "id": "WEgSgI",
+      "path": ""
+    },
+    {
+      "type": "Select",
+      "tagName": "select",
+      "icon": "right-triangle",
+      "tooltip": "Accepts a single value from a list",
+      "colorClass": "select",
+      "options": {
+        "sourceType": "ValuesList",
+        "valuesList": {
+          "1": "🟢 Todo",
+          "2": "🟡 In progress",
+          "3": "🟣 Done"
+        }
+      },
+      "name": "task_status",
+      "id": "qZ2cBM",
+      "path": ""
+    }
+  ],
+  "fileClassQueries": [],
+  "displayFieldsInContextMenu": true,
+  "globallyIgnoredFields": [],
+  "classFilesPath": null,
+  "isAutosuggestEnabled": true,
+  "fileClassAlias": "fileClass",
+  "settingsVersion": "5.32",
+  "firstDayOfWeek": 1,
+  "enableLinks": true,
+  "enableTabHeader": true,
+  "enableEditor": true,
+  "enableBacklinks": true,
+  "enableStarred": true,
+  "enableFileExplorer": true,
+  "enableSearch": true,
+  "enableProperties": true,
+  "tableViewMaxRecords": 20,
+  "frontmatterListDisplay": "asArray",
+  "fileClassExcludedFolders": [],
+  "showIndexingStatusInStatusBar": true,
+  "fileIndexingExcludedFolders": [],
+  "fileIndexingExcludedExtensions": [
+    ".excalidraw.md"
+  ],
+  "fileIndexingExcludedRegex": [],
+  "frontmatterOnly": false,
+  "showFileClassSelectInModal": true,
+  "chooseFileClassAtFileCreation": false,
+  "autoInsertFieldsAtFileClassInsertion": false,
+  "fileClassIcon": "package",
+  "isAutoCalculationEnabled": true,
+  "disableDataviewPrompt": false
+}

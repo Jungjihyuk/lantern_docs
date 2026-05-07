@@ -1,0 +1,84 @@
+# ============================================================
+# .gitignore 분류: 누가/무엇이 생성하는가
+# ============================================================
+# 1. Environment   — OS, IDE, Editor가 생성
+# 2. Obsidian      — Obsidian Vault가 생성 (개인 상태 분리)
+# 3. Harness       — 백업 / 사용자별 상태
+# 4. AI / Agent    — Claude 등이 생성
+# ============================================================
+
+
+# ========================= 1. Environment ==========================
+
+## OS - macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+## OS - Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+## IDE / Editor
+.vscode/
+.cursor/
+.idea/
+.antigravity/
+*.swp
+*.swo
+*~
+
+## Logs
+*.log
+
+
+# =========================== 2. Obsidian ===========================
+
+## 사용자별 워크스페이스 / 캐시 — Vault 공유 설정만 commit
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/graph.json
+
+## 플러그인 데이터 / 핫 리로드 마커 — 공유할 플러그인 설정은 화이트리스트
+.obsidian/plugins/*/data.json
+!.obsidian/plugins/metadata-menu/data.json
+.obsidian/plugins/**/.hotreload
+
+## Trash (휴지통 플러그인)
+.trash/
+
+
+# =========================== 3. Harness ============================
+
+## 백업 파일 (sed in-place 등이 자동 생성)
+*.bak
+*.bak.*
+
+## 임시 / 초안 (개인 작업용 — 구조만 commit)
+_drafts/
+_tmp/
+
+## 프로젝트 단위 runtime
+runtime/
+
+
+# ====================== 4. AI / Agent Tools =========================
+
+## Claude — skills 및 문서 템플릿 데이터는 공유, 개인 설정은 제외
+.claude/*
+!.claude/skills/
+!.claude/skills/**
+!.claude/docs-file.json
+!.claude/docs-file-template.json
+.claude/settings.local.json
+.claude/**/*.bak.*

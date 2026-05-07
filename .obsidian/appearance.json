@@ -1,0 +1,19 @@
+{
+  "cssTheme": "Blue Topaz",
+  "nativeMenus": false,
+  "theme": "moonstone",
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "page-width",
+    "test-md-style",
+    "rainbow-tags",
+    "smart-tags",
+    "checkboxes",
+    "callout",
+    "table",
+    "multi_columns",
+    "body-with",
+    "file-width",
+    "tags"
+  ]
+}

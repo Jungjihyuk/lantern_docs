@@ -1,0 +1,15 @@
+body {
+    --file-width: 70%;
+}
+
+# 편집 모드
+#.workspace-leaf .markdown-source-view .cm-content {
+#    max-width: var(--file-width) !important;
+#    margin: 0 auto !important;
+#}
+
+# 읽기 모드
+#.workspace-leaf .markdown-preview-view .markdown-preview-sizer {
+#    max-width: var(--file-width) !important;
+#    margin: 0 auto !important;
+}

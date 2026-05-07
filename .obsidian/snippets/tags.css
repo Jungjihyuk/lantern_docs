@@ -1,0 +1,124 @@
+body { 
+    --color-todo: rgba(150, 220, 220, 0.5);
+    --color-health: rgba(155, 217, 255, 0.5);
+    --color-mind: rgba(170, 130, 255, 0.53);
+    --color-record: rgba(138, 231, 55, 0.53);
+    --color-study: rgba(255, 198, 26, 0.53);
+    --color-career: rgba(221, 0, 60, 0.53);
+    --color-obsidian: rgba(70, 25, 215, 0.48);
+    --color-book: rgba(255, 158, 0, 0.48);
+    --color-project: rgba(100, 125, 150, 0.7);
+    --color-review: rgba(230, 110, 70, 0.4);
+    --color-stock: rgba(20, 70, 230, 0.7);
+    --white-text: rgba(255, 255, 255, 1); 
+} 
+
+/* Reading View & Source Mode */
+
+a.tag[href^="#todo"]{ 
+    color: var(--white-text)!important;
+    background-color: var(--color-todo)!important;
+}
+
+a.tag[href^="#health"]{
+    color: var(--white-text)!important;
+    background-color: var(--color-health)!important;
+}
+
+a.tag[href^="#mind"]{
+    color: var(--white-text)!important;
+    background-color: var(--color-mind)!important;
+}
+
+a.tag[href^="#record"]{
+    color: var(--white-text)!important;
+    background-color: var(--color-record)!important;
+}
+
+a.tag[href^="#study"]{
+    color: var(--white-text)!important;
+    background-color: var(--color-study)!important;
+}
+
+a.tag[href^="#career"]{
+    color: var(--white-text)!important;
+    background-color: var(--color-career)!important;
+}
+
+a.tag[href^="#obsidian"]{
+    color: var(--white-text)!important;
+    background-color: var(--color-obsidian)!important;
+}
+
+a.tag[href^="#project"]{
+    color: var(--white-text)!important;
+    background-color: var(--color-project)!important;
+}
+
+a.tag[href^="#review/"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-review) !important;
+}
+
+a.tag[href^="#stock"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-stock) !important;
+}
+
+
+/* Live Preview Mode */
+
+.cm-s-obsidian span[class*="cm-tag-todo"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-record) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-health"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-health) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-mind"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-mind) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-record"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-record) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-study"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-study) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-career"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-career) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-obsidian"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-obsidian) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-book"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-book) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-project"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-project) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-review"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-review) !important;
+}
+
+.cm-s-obsidian span[class*="cm-tag-stock"]{
+    color: var(--white-text) !important;
+    background-color: var(--color-stock) !important;
+}
